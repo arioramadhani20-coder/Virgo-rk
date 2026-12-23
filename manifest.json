@@ -1,0 +1,9 @@
+{
+  "name": "Virgo RK",
+  "short_name": "Virgo RK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a101d",
+  "theme_color": "#0a101d",
+  "description": "Virgo RK — teman AI pribadi."
+}
